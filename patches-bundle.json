@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-26T15:24:00",
+  "description": "# [1.6.0-dev.11](https://github.com/AmpleReVanced/revanced-patches/compare/v1.6.0-dev.10...v1.6.0-dev.11) (2026-11-26)\n\n\n### Features\n\n* **kakaotalk:** show who hid messages in open chats ([e83f08d](https://github.com/AmpleReVanced/revanced-patches/commit/e83f08d62bd760b02c3ae7b1740c196f13a5ba75))",
+  "download_url": "https://github.com/AmpleReVanced/revanced-patches/releases/download/v1.6.0-dev.11/patches-1.6.0-dev.11.mpp",
+  "signature_download_url": "",
+  "version": "1.6.0-dev.11"
+}
