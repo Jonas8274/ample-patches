@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-27T14:06:43",
+  "description": "# [1.6.0-dev.15](https://github.com/AmpleReVanced/revanced-patches/compare/v1.6.0-dev.14...v1.6.0-dev.15) (2026-11-27)\n\n\n### Features\n\n* **navermap:** support version `6.13.1.2` ([924e093](https://github.com/AmpleReVanced/revanced-patches/commit/924e0936442b2008e0ba0313e41e5419b86a998f))",
+  "download_url": "https://github.com/AmpleReVanced/revanced-patches/releases/download/v1.6.0-dev.15/patches-1.6.0-dev.15.mpp",
+  "signature_download_url": "",
+  "version": "1.6.0-dev.15"
+}
